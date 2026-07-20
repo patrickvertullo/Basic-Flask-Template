@@ -24,3 +24,7 @@ INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's
 INFO:werkzeug: * Restarting with stat
 WARNING:werkzeug: * Debugger is active!
 INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
