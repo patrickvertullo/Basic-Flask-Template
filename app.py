@@ -4,14 +4,40 @@ import logging
 
 #---CONFIGURE APP---------------------------------------------------
 app = Flask(__name__)
+app.config['SECRET_KEY'] = 'mysecretkey'
 logging.basicConfig(filename='logs/flask.log', level=logging.INFO)
 sys.tracebacklimit = 10
 
 #---VIEW FUNCTIONS----------------------------------------------------
 @app.route('/')
 def login():
+    app.logger.info("Login")
+    session['permission'] = 'admin'
+    return "Login Page"
+
+@app.route('/logout')
+def logout():
+    app.logger.info("Logout")
+    session.clear()
+    return redirect('/login')
+
+@app.route('/register')
+def register():
+    app.logger.info("Register")
+    return "Registration Page"
+
+@app.route('/home')
+def home():
+    if 'permission' in session:
+        if session['permission'] == ' admin':
+            return "Welcome Admin, shoutout brad"
     app.logger.info("Home")
-    return "Hello World"
+    return "Home Page"
+
+@app.route('/admin')
+def admin():
+    app.logger.info("Admin")
+    return "Admin Page"
 
 #main method called web server application
 if __name__ == '__main__':
