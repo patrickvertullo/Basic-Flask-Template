@@ -2,6 +2,7 @@ from flask import *
 import sys
 import logging
 from interfaces.databaseinterface import Database
+from interfaces.hashing import hash_password, check_password
 
 #---CONFIGURE APP---------------------------------------------------
 app = Flask(__name__)
@@ -18,11 +19,13 @@ def backdoor():
 #---VIEW FUNCTIONS----------------------------------------------------
 @app.route('/', methods=['GET', 'POST'])
 def login():
+    if 'userid' in session:
+        return redirect('/home')
     if request.method == 'POST':
         email = request.form.get('email') #name of the input
         password = request.form.get('password') #name of input
-        results = DATABASE.ViewQuery('SELECT * FROM users WHERE email = ? and password = ?', (email,password))
-        if results:
+        results = DATABASE.ViewQuery('SELECT * FROM users WHERE email = ?', (email,))
+        if results and check_password(results[0]['password'], password):
             session['userid'] = results[0]['userid']
             session['permission'] = results[0]['permission']
             flash("Login successful!")
@@ -36,7 +39,7 @@ def login():
 def logout():
     app.logger.info("Logout")
     session.clear()
-    return redirect('/login')
+    return redirect('/')
 
 @app.route('/register', methods=['GET', 'POST'])
 def register():
@@ -51,21 +54,13 @@ def register():
         else:
             results = DATABASE.ViewQuery('SELECT * FROM users WHERE email = ?', (email,))
             if not results:
-                DATABASE.ModifyQuery('INSERT INTO users (email, password, firstname, lastname) VALUES (?, ?, ?, ?)', (email, password, firstname, lastname))
+                hashed_password = hash_password(password)
+                DATABASE.ModifyQuery('INSERT INTO users (email, password, firstname, lastname) VALUES (?, ?, ?, ?)', (email, hashed_password, firstname, lastname))
                 flash("Registration successful. Please login.")
                 return redirect('/')
             else:
-                flash("Email already exists. Please try again.")    
-    app.logger.info("Register")
+                flash("Email already exists. Please try again.")
     return render_template('register.html')
-
-@app.route('/home')
-def home():
-    app.logger.info("Home")
-    if 'userid' not in session:
-        flash("You must be logged in to access this page.")
-        return redirect('/')
-    return render_template('home.html')
 
 @app.route('/admin')
 def admin():
@@ -76,11 +71,33 @@ def admin():
             return render_template('admin.html', users=results)
         flash("You do not have permission to access this page.")
         return redirect('/home')
-            
-@app.route('/hash')
-def hashexistingpasswords():
-    if 'hashed' in session
+    return redirect('/login')
 
+@app.route('/home')
+def home():
+    app.logger.info("home")
+    if 'userid' in session:
+        return render_template('home.html')
+    return redirect('/login')
+
+@app.route('/delete_user/<int:userid>')
+def delete_user(userid):
+    # Check if user is admin
+    if 'permission' not in session or session['permission'] != 'admin':
+        flash("You do not have permission to delete users.")
+        return redirect('/home')
+    
+    # Prevent admin from deleting themselves
+    if session['userid'] == userid:
+        flash("You cannot delete your own admin account.")
+        return redirect('/admin')
+    
+    # Delete the user
+    DATABASE.ModifyQuery('DELETE FROM users WHERE userid = ?', (userid,))
+    app.logger.info(f"User {userid} deleted by admin {session['userid']}")
+    flash("User deleted successfully.")
+    return redirect('/admin')
+            
 #main method called web server application
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True) #runs a local server on port 5000

@@ -480,3 +480,319 @@ INFO:werkzeug: * Restarting with stat
 WARNING:werkzeug: * Debugger is active!
 INFO:werkzeug: * Debugger PIN: 620-851-752
 >>>>>>> d1475740d153762a306fcb08619b058bec5902f7
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.233.24:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:06] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:06] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:06] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:13] "GET /backdoor HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:43] "[32mGET /hash HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:44] "[33mGET /home HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:31:52] "GET /backdoor HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.233.24:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:14] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:15] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:15] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:25] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:26] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:26] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:26] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=wklRWojmyLbb35Z8YbBn HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:26] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:40] "GET /backdoor HTTP/1.1" 200 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:44] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:44] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:44] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:53] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:53] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:53] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:32:54] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=wklRWojmyLbb35Z8YbBn HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.233.24:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:21] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:22] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:22] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:Hashed password for userid: 1
+INFO:app:Hashed password for userid: 2
+INFO:app:Password hashing complete. Total hashed: 2
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:26] "[32mGET /hash HTTP/1.1[0m" 302 -
+INFO:app:admin
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:26] "[35m[1mGET /admin HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:26] "GET /admin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:26] "GET /admin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:27] "GET /admin?__debugger__=yes&cmd=resource&f=console.png&s=vHMCJ3VxEANKRXYVg4su HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:27] "GET /admin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:34:49] "GET /backdoor HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.233.24:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:35:58] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:35:58] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:35:58] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:08] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:08] "[33mGET /home HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:44] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:44] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:44] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:49] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:49] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:36:49] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:29] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:29] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:29] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:32] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:32] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:37:32] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:38:25] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:38:25] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:38:25] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:19] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:19] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:19] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:20] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:23] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:23] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:23] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:39:24] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:30] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:30] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:30] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:admin
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:33] "GET /admin HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:33] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:33] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:39] "[32mGET /register HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:39] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:39] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:39] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:42] "[32mGET /register HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:42] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:43] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:41:43] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:42:50] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:42:51] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:42:51] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:13] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:13] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:14] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:37] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:37] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:43:37] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:27] "POST /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:27] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:27] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:admin
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:35] "GET /admin HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:35] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:44:35] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:03] "[32mPOST /register HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:03] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:03] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:04] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:04] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:07] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:07] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:08] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:24] "POST /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:25] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:25] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:29] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:30] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:30] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:30] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:32] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:33] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:33] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:46:33] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:30] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:30] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:31] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:31] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:32] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:32] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:33] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:33] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:34] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:35] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:35] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:35] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:app:Logout
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:41] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:48:41] "[33mGET /login HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Logout
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:06] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:06] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:06] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:06] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:10] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:10] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:10] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:12] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:12] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:12] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:22] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:22] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:22] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:22] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:32] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:32] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:33] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:33] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:Logout
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:35] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:36] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:36] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:36] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:app:Login
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:38] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:38] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:38] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:47] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:app:home
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:47] "GET /home HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:47] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:47] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:admin
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:50] "GET /admin HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:50] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:50] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+INFO:app:User 4 deleted by admin 1
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:58] "[32mGET /delete_user/4 HTTP/1.1[0m" 302 -
+INFO:app:admin
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:59] "GET /admin HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:59] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Aug/2026 10:49:59] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
