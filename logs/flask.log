@@ -1,6 +1,7 @@
 INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:5000
+<<<<<<< HEAD
  * Running on http://10.0.244.82:5000
 INFO:werkzeug:[33mPress CTRL+C to quit[0m
 INFO:werkzeug: * Restarting with stat
@@ -422,10 +423,14 @@ INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:5000
  * Running on http://10.0.233.58:5000
+=======
+ * Running on http://10.0.235.48:5000
+>>>>>>> d1475740d153762a306fcb08619b058bec5902f7
 INFO:werkzeug:[33mPress CTRL+C to quit[0m
 INFO:werkzeug: * Restarting with stat
 WARNING:werkzeug: * Debugger is active!
 INFO:werkzeug: * Debugger PIN: 620-851-752
+<<<<<<< HEAD
 INFO:app:Login
 INFO:werkzeug:127.0.0.1 - - [03/Aug/2026 10:03:54] "GET / HTTP/1.1" 200 -
 INFO:werkzeug:127.0.0.1 - - [03/Aug/2026 10:03:54] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
@@ -451,3 +456,27 @@ INFO:app:Login
 INFO:werkzeug:127.0.0.1 - - [03/Aug/2026 10:06:20] "GET / HTTP/1.1" 200 -
 INFO:werkzeug:127.0.0.1 - - [03/Aug/2026 10:06:20] "[36mGET /static/css/custom.css HTTP/1.1[0m" 304 -
 INFO:werkzeug:127.0.0.1 - - [03/Aug/2026 10:06:20] "[36mGET /static/js/new_ajax_helper.js HTTP/1.1[0m" 304 -
+=======
+INFO:app:Home
+INFO:werkzeug:127.0.0.1 - - [17/Jul/2026 13:08:14] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Jul/2026 13:08:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.233.55:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:app:Home
+INFO:werkzeug:127.0.0.1 - - [20/Jul/2026 09:52:32] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Jul/2026 09:52:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+INFO:werkzeug: * Detected change in "c:\\Users\\S7134272\\OneDrive - St Joseph's College, Gregory Terrace\\2026\\Digital Solutions\\Term 3\\Basic-Flask-Template\\app.py", reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 620-851-752
+>>>>>>> d1475740d153762a306fcb08619b058bec5902f7
